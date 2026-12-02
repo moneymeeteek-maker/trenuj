@@ -6,7 +6,7 @@
 
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta name="theme-color" content="#090b16"><title>DANIEL MODE // Plan treningowy</title>
+<meta name="theme-color" content="#090b16"><title>PLAN KRYSTIANA // Plan treningowy</title>
 
 <style>
 
@@ -38,13 +38,13 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;background-ima
 
 <body><main class="wrap">
 
-<header class="top"><div class="brand">DANIEL MODE // CALISTHENICS<small>BEGINNER TRAINING PROTOCOL</small></div><div class="pill">3 DNI • PON / ŚR / PT</div></header>
+<header class="top"><div class="brand">PLAN KRYSTIANA // CALISTHENICS<small>BEGINNER TRAINING PROTOCOL</small></div><div class="pill">3 DNI • PON / ŚR / PT</div></header>
 
 <section class="hero"><div><div class="tag">LEVEL 01 — START FROM ZERO</div><h1>Nie kombinuj.<br><span>Rób robotę.</span></h1><p>Plan Daniela rozpisany od podstaw. Kliknij ćwiczenie, przeczytaj instrukcję, wykonuj spokojnie i odhaczaj serie. Nie musisz być mocny pierwszego dnia — masz stawać się mocniejszy z każdym tygodniem.</p></div><div class="stats"><div class="stat"><b>3</b><span>Treningi w tygodniu</span></div><div class="stat"><b>21</b><span>Ćwiczeń w planie</span></div><div class="stat"><b>45–75</b><span>Minut na trening</span></div><div class="stat"><b>01</b><span>Cel: regularność</span></div></div></section>
 
 <div class="motivation">„Jeśli nie chcesz być jak <strong>Paweł</strong>, musisz ciężko zapierdalać. Nie szukaj wymówek — rób swoje, ale z głową. <strong>Każdy trening to krok do przodu.</strong>”</div>
 
-<section class="progress"><div class="ring" id="ring"><b id="pct">0%</b></div><div class="progtext"><b>Postęp Daniela</b><small id="progressText">Zrobione serie: 0</small></div><button class="reset" id="reset">Reset ↺</button></section>
+<section class="progress"><div class="ring" id="ring"><b id="pct">0%</b></div><div class="progtext"><b>Postęp Krystiana</b><small id="progressText">Zrobione serie: 0</small></div><button class="reset" id="reset">Reset ↺</button></section>
 
 <div class="heading"><div><h2>Plan tygodnia</h2><p>Poniedziałek — Push • Środa — Pull • Piątek — Full Body</p></div><input class="search" id="search" placeholder="⌕ Szukaj ćwiczenia..."></div>
 
@@ -54,9 +54,9 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;background-ima
 
 <div class="notice"><b>Zasady dla początkującego:</b><br>• Rozgrzewka 5–10 min: krążenia barków i nadgarstków, marsz/trucht w miejscu, lekkie przysiady i pompki przy ścianie.<br>• Odpoczywaj 60–90 s między seriami; jeśli oddech nie wrócił, odpocznij dłużej.<br>• Zakres powtórzeń to cel, nie rozkaz. Zacznij od dolnej granicy lub łatwiejszej wersji. Zostaw 1–3 powtórzenia w zapasie i pilnuj techniki.<br>• Regeneracja: 7–9 h snu, regularne jedzenie i dni odpoczynku. Ostry ból, zawroty głowy lub duszność to sygnał, by przerwać.<br>• Dipy między krzesłami rób tylko na stabilnym, nieruchomym sprzęcie. Nie używaj chwiejnych mebli ani nie schodź głęboko, jeśli barki bolą.<br>• Wiosłowanie pod stołem tylko wtedy, gdy stół jest naprawdę ciężki, stabilny i nie może się przewrócić. Jeśli nie masz pewnego stanowiska, pomiń tę wersję i wybierz bezpieczne wiosłowanie z plecakiem.</div>
 
-<div class="footer">DANIEL MODE • CONSISTENCY OVER EXCUSES • ONE REP AT A TIME</div></main>
+<div class="footer">PLAN KRYSTIANA • CONSISTENCY OVER EXCUSES • ONE REP AT A TIME</div></main>
 
-<div class="modal" id="modal"><div class="box"><header class="mhead"><small id="mday"></small><button class="close" id="close">×</button><h2 id="mname"></h2><p id="msub"></p></header><div class="mbody"><div class="chips" id="chips"></div><h3 class="sub">Jak wykonać — krok po kroku</h3><ol class="steps" id="steps"></ol><div class="tip" id="tip"></div><div class="sethead"><span>Odhacz wykonane serie</span><small id="setCount"></small></div><div class="sets" id="sets"></div><div class="cheer" id="cheer">DANIEL MITUŚ KURWA W CIEBIE WIERZY!<br><span>LEĆ Z TYM I PRZESTAŃ BYĆ PIZD00 🔥</span></div><div class="actions"><button class="action" id="prev">← Poprzednie</button><button class="action primary" id="next">Następne ćwiczenie →</button></div></div></div></div><div class="toast" id="toast"></div>
+<div class="modal" id="modal"><div class="box"><header class="mhead"><small id="mday"></small><button class="close" id="close">×</button><h2 id="mname"></h2><p id="msub"></p></header><div class="mbody"><div class="chips" id="chips"></div><h3 class="sub">Jak wykonać — krok po kroku</h3><ol class="steps" id="steps"></ol><div class="tip" id="tip"></div><div class="sethead"><span>Odhacz wykonane serie</span><small id="setCount"></small></div><div class="sets" id="sets"></div><div class="cheer" id="cheer">DANIEL W CIEBIE WIERZY!<br><span>LEĆ Z TYM I PRZESTAŃ BYĆ PIZD00 🔥</span></div><div class="actions"><button class="action" id="prev">← Poprzednie</button><button class="action primary" id="next">Następne ćwiczenie →</button></div></div></div></div><div class="toast" id="toast"></div>
 
 <script>
 
@@ -132,11 +132,11 @@ function renderDays(){$('days').innerHTML=plan.map((d,i)=>`<button class="day ${
 
 function renderGrid(){let d=plan[day],q=$('search').value.toLowerCase();$('workTitle').textContent=d.name+' — '+d.subtitle;$('dayLabel').textContent=d.date.toUpperCase()+' • '+d.items.length+' ĆWICZEŃ';let arr=d.items.map((e,i)=>({e,i})).filter(x=>x.e[0].toLowerCase().includes(q));$('grid').innerHTML=arr.map(({e,i})=>{let n=(done[k(day,i)]||[]).filter(Boolean).length;return `<button class="exercise ${n===e[1]?'done':''}" data-ex="${i}"><span class="ico">✦</span><span class="excopy"><b>${e[0]}</b><small>${e[1]} serie • ${e[2]} ${n?` • ${n}/${e[1]} zrobione`:''}</small></span><span class="arrow">›</span></button>`}).join('')||'<p>Nie znaleziono ćwiczenia.</p>';document.querySelectorAll('[data-ex]').forEach(b=>b.onclick=()=>open(+b.dataset.ex))}
 
-function open(i){ex=i;let d=plan[day],e=d.items[i],arr=done[k(day,i)]||Array(e[1]).fill(false);$('mday').textContent=`DZIEŃ 0${day+1} • ${d.name} • ${d.date.toUpperCase()}`;$('mname').textContent=e[0];$('msub').textContent=`Ćwiczenie ${i+1} z ${d.items.length} • dla początkującego: spokojnie i technicznie`;$('chips').innerHTML=`<span class="chip"><b>${e[1]}</b> serii</span><span class="chip"><b>${e[2]}</b> powtórzeń / czas</span>`;$('steps').innerHTML=e[3].map(x=>`<li>${x}</li>`).join('');$('tip').innerHTML='<b>Wskazówka dla Daniela:</b> '+e[4];$('sets').innerHTML=arr.map((v,n)=>`<label class="set"><input type="checkbox" data-set="${n}" ${v?'checked':''}> Seria ${n+1}</label>`).join('');$('setCount').textContent=`${arr.filter(Boolean).length}/${e[1]} wykonane`;$('cheer').classList.toggle('show',arr.every(Boolean));$('sets').querySelectorAll('input').forEach(c=>c.onchange=()=>{let a=done[k(day,i)]||Array(e[1]).fill(false);a[+c.dataset.set]=c.checked;done[k(day,i)]=a;save();$('setCount').textContent=`${a.filter(Boolean).length}/${e[1]} wykonane`;$('cheer').classList.toggle('show',a.every(Boolean));renderGrid();if(c.checked)toast('Seria zaliczona. Dobra robota, Daniel!')});$('prev').disabled=i===0;$('prev').style.opacity=i===0?'.35':'1';$('next').textContent=i===d.items.length-1?'Zamknij ✓':'Następne ćwiczenie →';$('modal').classList.add('open');document.body.style.overflow='hidden'}
+function open(i){ex=i;let d=plan[day],e=d.items[i],arr=done[k(day,i)]||Array(e[1]).fill(false);$('mday').textContent=`DZIEŃ 0${day+1} • ${d.name} • ${d.date.toUpperCase()}`;$('mname').textContent=e[0];$('msub').textContent=`Ćwiczenie ${i+1} z ${d.items.length} • dla początkującego: spokojnie i technicznie`;$('chips').innerHTML=`<span class="chip"><b>${e[1]}</b> serii</span><span class="chip"><b>${e[2]}</b> powtórzeń / czas</span>`;$('steps').innerHTML=e[3].map(x=>`<li>${x}</li>`).join('');$('tip').innerHTML='<b>Wskazówka dla Krystiana:</b> '+e[4];$('sets').innerHTML=arr.map((v,n)=>`<label class="set"><input type="checkbox" data-set="${n}" ${v?'checked':''}> Seria ${n+1}</label>`).join('');$('setCount').textContent=`${arr.filter(Boolean).length}/${e[1]} wykonane`;$('cheer').classList.toggle('show',arr.every(Boolean));$('sets').querySelectorAll('input').forEach(c=>c.onchange=()=>{let a=done[k(day,i)]||Array(e[1]).fill(false);a[+c.dataset.set]=c.checked;done[k(day,i)]=a;save();$('setCount').textContent=`${a.filter(Boolean).length}/${e[1]} wykonane`;$('cheer').classList.toggle('show',a.every(Boolean));renderGrid();if(c.checked)toast('Seria zaliczona. Dobra robota, Krystian!')});$('prev').disabled=i===0;$('prev').style.opacity=i===0?'.35':'1';$('next').textContent=i===d.items.length-1?'Zamknij ✓':'Następne ćwiczenie →';$('modal').classList.add('open');document.body.style.overflow='hidden'}
 
 function close(){ $('modal').classList.remove('open');document.body.style.overflow=''}
 
-$('close').onclick=close;$('modal').onclick=e=>{if(e.target===$('modal'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});$('prev').onclick=()=>{if(ex>0)open(ex-1)};$('next').onclick=()=>{if(ex<plan[day].items.length-1)open(ex+1);else close()};$('search').oninput=renderGrid;$('reset').onclick=()=>{if(confirm('Wyczyścić cały postęp Daniela?')){done={};save();renderGrid();toast('Nowy start. Lecimy od początku!')}};function toast(t){$('toast').textContent=t;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2100)}
+$('close').onclick=close;$('modal').onclick=e=>{if(e.target===$('modal'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});$('prev').onclick=()=>{if(ex>0)open(ex-1)};$('next').onclick=()=>{if(ex<plan[day].items.length-1)open(ex+1);else close()};$('search').oninput=renderGrid;$('reset').onclick=()=>{if(confirm('Wyczyścić cały postęp Daniela?')){done={};save();renderGrid();toast('Krystian, nowy start. Lecimy od początku!')}};function toast(t){$('toast').textContent=t;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2100)}
 
 renderDays();renderGrid();update();
 
